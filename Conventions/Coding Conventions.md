@@ -8,6 +8,8 @@ these requirements is **mandatory** for code to be approved.
 that no exceptions are allowed to the given conventions except explicitly
 specified.
 
+[Documentation](#documentation)
+
 ## Writing code
 ### Python and Django
 Python code should conform to [PEP-8](https://www.python.org/dev/peps/pep-0008/),
@@ -38,3 +40,5 @@ HTML should conform to the strict version HTML (XHTML standard).
 #### JavaScript: Extra specification
 JavaScript code should conform to the [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html),
 except for the part about the Google-specific methods.
+
+## Documenting code
