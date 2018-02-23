@@ -1,6 +1,6 @@
-# Testing code
-[<< Back](Coding%20Conventions.md)
+[< Back](Guide.md)
 
+# Testing code
 Testing is highly important. Without sufficient tests, functionality
 **will not be merged** into `develop`, `release-*` or `master` branches.
 

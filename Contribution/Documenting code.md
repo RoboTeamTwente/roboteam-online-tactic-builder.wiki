@@ -1,5 +1,6 @@
+[< Back](Guide.md)
+
 # Documenting code
-[<< Back](Coding%20Conventions.md)
 
 ## General
 

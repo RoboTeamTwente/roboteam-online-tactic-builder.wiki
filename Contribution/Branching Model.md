@@ -1,3 +1,5 @@
+[< Back](Guide.md)
+
 # Branching Model
 This document describes the branching model that should be followed
 within the project. The used model has been inspired by ['A successful
