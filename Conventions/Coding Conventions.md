@@ -9,6 +9,7 @@ that no exceptions are allowed to the given conventions except explicitly
 specified.
 
 These conventions are divided into three sections:
+
 * [Writing code](#markdown-header-writing-code)
 * [Documenting code](#markdown-header-documenting-code)
 * [Testing code](#markdown-header-testing-code)
