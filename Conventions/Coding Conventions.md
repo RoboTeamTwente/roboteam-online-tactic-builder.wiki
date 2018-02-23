@@ -27,7 +27,7 @@ To use it in WebStorm (or any other JetBrains program), do the following:
 if it's not yet in your project.
 1. Go to `Settings` > `Editor` > `Code Style`
 1. Click the settings wheel and select `Import Scheme` > `IntelliJ IDEA code style XML`
-![](../assets/img/convention_install_default.png)
+![Install picture](../assets/img/convention_install_default.png)
 1. Select the the XML file
 1. When committing your code, select `Reformat code` or click `Code` >
 `Reformat Code` manually each time before committing your code.
