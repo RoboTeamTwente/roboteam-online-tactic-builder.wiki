@@ -16,4 +16,4 @@ Branch | Description | Branch off from | Merge back to | Protection
 `develop` | Branch containing the version which is currently under development, but always production ready. It should always contain a working product. | `master` or `release` | - | Changes only via reviewed pull requests and squash merging
 `feature-*` | Branches for development of new features. | `develop` | `develop` | None
 
-![](assets/img/branching_model.png)
+![](../assets/img/branching_model.png)
