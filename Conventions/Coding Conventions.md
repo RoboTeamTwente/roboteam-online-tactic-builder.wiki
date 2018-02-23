@@ -8,7 +8,10 @@ these requirements is **mandatory** for code to be approved.
 that no exceptions are allowed to the given conventions except explicitly
 specified.
 
-[Documentation](#documentation)
+These conventions are divided into three sections:
+* [Writing code](#markdown-header-writing-code)
+* [Documenting code](#markdown-header-documenting-code)
+* [Testing code](#markdown-header-testing-code)
 
 ## Writing code
 ### Python and Django
