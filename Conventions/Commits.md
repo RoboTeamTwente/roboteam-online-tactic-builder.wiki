@@ -13,11 +13,11 @@ changed. For complex commits, use a description. For instance:
 #!python
 
 # Good commit message
-Changed Search algorithm for search field to MergeSort.
+Updated Commit Guideline with Before Commit actions
 
 # Bad commit messages
-Updated to Mergesort
-Updated search
+Added Before Commit
+Updated guideline
 
 ```
 
