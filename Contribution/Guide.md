@@ -26,7 +26,7 @@ new branch: `hotfix-<fixed-bug>`
 ## 2. Coding
 This section specifies how all pieces of code should be
 *written*, *documented* and *tested*, in order to guarantee code quality
-and guarantee is very well possible to build upon the code. Following
+and guarantee that it is very well possible to build upon the code. Following
 these requirements is **mandatory** for code to be approved.
 
 In this project, convention is preferred over configuration. This means
