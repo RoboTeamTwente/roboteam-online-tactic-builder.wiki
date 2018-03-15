@@ -1,0 +1,5 @@
+- Add a blank file called rtt_tactics.b3 in catkin_ws/src/roboteam_tactics/src/tree/projects/
+- Add ${CMAKE_CURRENT_SOURCE_DIR}/rtt_tactics.b3 in catkin_ws/src/roboteam_tactics/src/tree/projects/CMakelists.txt
+- Touch catkin_ws/src/roboteam_tactics/CMakelists.txt
+- Run catkin_make twice in catkin_ws
+- Should work
