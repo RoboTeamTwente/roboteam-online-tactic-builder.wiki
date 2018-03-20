@@ -27,7 +27,8 @@ Always make sure the environment for this project is activated when working on t
 ```
 #!.bashrc
 alias rtts_py="source ~/venv/rttsupport/bin/activate"
-alias rtts_cd="cd <path to your workspace>"
+alias rtts_cd="cd ~/catkin_ws/roboteam-tactic-builder/websimulator"
+alias rtts="source ~/venv/rttsupport/bin/activate && cd ~/catkin_ws/roboteam-tactic-builder/websimulator"
 ```
 
 ### Libraries ###
