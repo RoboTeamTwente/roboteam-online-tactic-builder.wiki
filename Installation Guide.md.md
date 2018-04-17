@@ -2,6 +2,9 @@
 
 ## Installing required software ##
 
+First install the required software and initialize ros.
+
+
 ```
 #!bash
 
@@ -26,6 +29,8 @@ source ~/.bashrc
 ### Current location = ~/ ###
 
 
+Create a catkin workspace. 
+
 ```
 #!bash
 
@@ -41,6 +46,7 @@ source ~/.bashrc
 ## Pulling RoboTeam software ##
 ### Current location = ~/catkin_ws/ ###
 
+Sync the roboteam software.
 
 ```
 #!bash
@@ -59,6 +65,8 @@ Press enter when asked for SSH or HTTPS
 ## Switch to the right branches ##
 ### Current location = ~/catkin_ws ###
 
+
+Switch to the branches from which this project started.
 
 ```
 #!bash
@@ -80,10 +88,12 @@ cd .. && cd roboteam_tactics && git checkout 7d7814e
 ### Current location = ~/catkin_ws/src/roboteam_tactics ##
 
 
+Make sure the new tactics are build by telling catkin to build it.
+
 ```
 #!bash
 
-cd src/trees/projects
+cd src/trees/projects 
 sed -i 's/emiel/tactics/g' CMakeLists.txt
 cat >> rtt_tactics.b3
 ```
@@ -100,7 +110,7 @@ Now press CTRL-C to save and quit:
 ```
 
 
-
+Now enable the launch file which plays a 1v1 situation.
 
 ```
 #!bash
@@ -132,6 +142,7 @@ Press CTRL-C to save and quit:
 ## First catkin make #
 ### Current location = ~/catkin_ws/src/roboteam_tactics/launch_files ##
 
+Catkin make the project twice. The second one is necessary as the first one only initializes the build files.
 
 ```
 #!bash
