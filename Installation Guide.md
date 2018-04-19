@@ -408,6 +408,34 @@ Press CTRL-C to save and quit:
 </VarXML>
 ```
 
+Try launching grsim in order to make sure that it works:
+
+
+```
+#!bash
+
+cd ../bin
+./grsim
+```
+
+In case it does not work replace all the commas with dots in the configuration file.
+
+```
+#!bash
+gedit ~/.grsim.xml
+
+```
+
+Afterwards make sure the config file is read only.
+
+```
+#!bash
+
+chmod 444 ~/.grsim.xml
+```
+
+
+
 
 
 ## Pulling project code #
