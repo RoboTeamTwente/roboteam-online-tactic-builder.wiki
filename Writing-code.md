@@ -1,4 +1,4 @@
-[< Back](Guide.md)
+[< Back](Guide)
 
 # Writing code
 
