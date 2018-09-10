@@ -1,4 +1,4 @@
-[< Back](../Home.md)
+[< Back](Home)
 
 # Contribution Guide
 To ensure smooth project development and a high quality result, please
