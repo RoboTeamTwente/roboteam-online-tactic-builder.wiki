@@ -1,4 +1,4 @@
-[< Back](https://bitbucket.org/RoboSupportTeam/roboteam-tactic-builder/wiki/Home)
+[< Back](Home)
 
 # Getting Started #
 This document explains the initial setup when first cloning the project, it will set you up for development. Next to that it will also explain how you can eventually start the development server.
