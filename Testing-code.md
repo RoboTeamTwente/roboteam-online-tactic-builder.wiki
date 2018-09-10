@@ -1,4 +1,4 @@
-[< Back](Guide.md)
+[< Back](Guide)
 
 # Testing code
 Testing is highly important. Without sufficient tests, functionality
